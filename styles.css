@@ -1,0 +1,74 @@
+* {
+    background-color: rgb(3, 13, 31);
+    font-family: 'Jockey One', Tahoma, Geneva, Verdana, sans-serif;
+    color: antiquewhite;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    font-size: 5rem;
+    padding: 5rem;
+}
+
+div {
+    display: flex;
+    justify-content: center;
+    size: 6rem;
+
+}
+
+#button {
+    font-size: 20px;
+    size: 8rem;
+    padding: 2rem;
+    border-radius: 2rem;
+    border-style: none;
+    background-color: rgb(1, 91, 96);
+    color: antiquewhite;
+}
+
+#message {
+    display: inline-block;
+    justify-content: center;
+    font-size: 5rem;
+    padding: 2rem;
+    color: goldenrod;
+}
+
+#buttonTwo {
+    font-size: 20px;
+    size: 8rem;
+    padding: 2rem;
+    border-radius: 2rem;
+    border-style: none;
+    background-color: rgb(1, 91, 96);
+    color: antiquewhite;
+}
+
+#messageOfRelegation {
+    display: inline-block;
+    justify-content: center;
+    font-size: 5rem;
+    padding: 2rem;
+    color: goldenrod;
+}
+
+#buttonThree {
+    font-size: 20px;
+    size: 8rem;
+    padding: 2rem;
+    border-radius: 2rem;
+    border-style: none;
+    background-color: rgb(1, 91, 96);
+    color: antiquewhite;
+}
+
+#messageGots {
+    display: inline-block;
+    justify-content: center;
+    font-size: 5rem;
+    padding: 2rem;
+    color: goldenrod;
+}

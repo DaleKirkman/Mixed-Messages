@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css" type="text/css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Cal+Sans&family=Exile&family=Fredericka+the+Great&family=Jockey+One&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Pacifico&family=Poiret+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script src="./script.js"></script>
+    <title>Premier League Champions!</title>
+</head>
+<body>
+    <header>Who is going to win the Premier League?</header>
+    <div>
+        <input type="button" id="button" value="2025/2026 Winners?" onclick="clubGenerator();"/>
+    </div>
+    <div>
+        <p id="message" ></p>
+    </div>
+
+     <header>Who is going to be relegated from the Premier League?</header>
+    <div>
+        <input type="button" id="buttonTwo" value="2025/2026 Relgated Team?" onclick="clubGeneratorRelegation();"/>
+    </div>
+    <div>
+        <p id="messageOfRelegation" ></p>
+    </div>
+
+    <header>The game of the season?</header>
+    <div>
+        <input type="button" id="buttonThree" value="2025/2026 Game of the Season?" onclick="clubGeneratorGots();"/>
+    </div>
+    <div>
+        <p id="messageGots" ></p>
+    </div>
+    
+</body>
+</html>
